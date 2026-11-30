@@ -149,8 +149,8 @@ document.addEventListener("DOMContentLoaded", () => {
   };
 
   const linksList = {
-    1: "https://youtu.be", 2: "https://youtu.be", 3: "https://youtu.be", 4: "https://youtu.be",
-    5: "https://youtu.be", 6: "https://youtu.be", 7: "https://youtu.be", 8: "https://youtu.be",
+    1: "https://youtu.be/rrTtU9FwnxE", 2: "https://youtu.be/etUWyR3p35M", 3: "https://youtu.be/gUbMWjxki5g", 4: "https://youtu.be/NGZna0MYIG0",
+    5: "https://youtu.be/9YO4WU8QYZ4", 6: "https://youtu.be", 7: "https://youtu.be", 8: "https://youtu.be",
     9: "https://youtu.be", 10: "https://youtu.be", 11: "https://youtu.be", 12: "https://youtu.be",
     13: "https://youtu.be", 14: "https://youtu.be", 15: "https://youtu.be", 16: "https://youtu.be",
     17: "https://youtu.be", 18: "https://youtu.be", 19: "https://youtu.be", 20: "https://youtu.be",
