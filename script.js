@@ -153,8 +153,8 @@ document.addEventListener("DOMContentLoaded", () => {
     5: "https://youtu.be/9YO4WU8QYZ4", 6: "https://youtu.be/bWfrC9f0SjM", 7: "https://youtu.be/Z_WN5WUHzQg", 8: "https://youtu.be/cpycekLqCvw",
     9: "https://youtu.be/IFZ-m3IyYw8", 10: "https://youtu.be/lEHOCzS0nHk", 11: "https://youtu.be/E9wTuZ7-EaM", 12: "https://youtu.be/KdqiIELP4ms",
     13: "https://youtu.be/n3UC2gDohDw", 14: "https://youtu.be/8UDED-jqwrk", 15: "https://youtu.be/pVm8ZQAj37M", 16: "https://youtu.be/bd2ku-ZyoyQ",
-    17: "https://youtu.be/rqfDq3hlU2Y", 18: "https://youtu.be/4T_-Sbxma2E", 19: "https://youtu.be", 20: "https://youtu.be",
-    21: "https://youtu.be", 22: "https://youtu.be", 23: "https://youtu.be", 24: "https://youtu.be",
+    17: "https://youtu.be/rqfDq3hlU2Y", 18: "https://youtu.be/4T_-Sbxma2E", 19: "https://youtu.be/oBx818Ko1bc", 20: "https://youtu.be/begTaZaYRug",
+    21: "https://youtu.be/r6nGNXR8zGk", 22: "https://youtu.be/7sUfI9UO9Wk", 23: "https://youtu.be/0rwH0mFAdEQ", 24: "https://youtu.be",
     25: "https://youtu.be", 26: "https://youtu.be", 27: "https://youtu.be", 28: "https://youtu.be",
     29: "https://youtu.be", 30: "https://youtu.be", 31: "https://youtu.be",
   };
