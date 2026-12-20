@@ -154,8 +154,8 @@ document.addEventListener("DOMContentLoaded", () => {
     9: "https://youtu.be/IFZ-m3IyYw8", 10: "https://youtu.be/lEHOCzS0nHk", 11: "https://youtu.be/E9wTuZ7-EaM", 12: "https://youtu.be/KdqiIELP4ms",
     13: "https://youtu.be/n3UC2gDohDw", 14: "https://youtu.be/8UDED-jqwrk", 15: "https://youtu.be/pVm8ZQAj37M", 16: "https://youtu.be/bd2ku-ZyoyQ",
     17: "https://youtu.be/rqfDq3hlU2Y", 18: "https://youtu.be/4T_-Sbxma2E", 19: "https://youtu.be/oBx818Ko1bc", 20: "https://youtu.be/begTaZaYRug",
-    21: "https://youtu.be/r6nGNXR8zGk", 22: "https://youtu.be/7sUfI9UO9Wk", 23: "https://youtu.be/0rwH0mFAdEQ", 24: "https://youtu.be",
-    25: "https://youtu.be", 26: "https://youtu.be", 27: "https://youtu.be", 28: "https://youtu.be",
+    21: "https://youtu.be/r6nGNXR8zGk", 22: "https://youtu.be/7sUfI9UO9Wk", 23: "https://youtu.be/0rwH0mFAdEQ", 24: "https://youtu.be/tFi0yCh5QQc",
+    25: "https://youtu.be/Ly9y2aG7lmY", 26: "https://youtu.be", 27: "https://youtu.be", 28: "https://youtu.be",
     29: "https://youtu.be", 30: "https://youtu.be", 31: "https://youtu.be",
   };
 
@@ -280,11 +280,12 @@ document.addEventListener("DOMContentLoaded", () => {
 
   // ЛОГИКА НОВОГОДНИХ ПОДАРКОВ
   const gifts = document.querySelectorAll(".gift");
-  const giftWishes = {
-    1: "Поздравляю! С Новым Годом! 🎉 Дарим вам скидку 10% на следующий абонемент! Пусть этот год принесет новые спортивные победы!",
-    2: "С наступающим Новым Годом! 🎄 Ловите подарок: Бесплатное персональное занятие с тренером! Будьте сильнее в новом году!",
-    3: "Ура! С Новым Годом! 🎁 Вы открыли секретный бонус: скидка 15% на любой групповой марафон! Проведите праздники с пользой!",
-  };
+const giftWishes = {
+  1: "С Новым годом! 🎄✨\nВы прошли целый месяц заботы о себе, и мой главный подарок — персональный разбор вашей осанки «ДО и ПОСЛЕ».\nЯ сравню ваши фото, покажу, что уже изменилось за 31 день, подскажу, на что обратить внимание дальше, и дам личные рекомендации для закрепления результата.\nСделайте фото «ПОСЛЕ» в тех же ракурсах и присылайте мне в личные сообщения. Буду рада увидеть ваш прогресс! 🎁❤️",
+  2: "С Новым годом! 🎄✨\nВы прошли целый месяц заботы о себе, и мой главный подарок — персональный разбор вашей осанки «ДО и ПОСЛЕ».\nЯ сравню ваши фото, покажу, что уже изменилось за 31 день, подскажу, на что обратить внимание дальше, и дам личные рекомендации для закрепления результата.\nСделайте фото «ПОСЛЕ» в тех же ракурсах и присылайте мне в личные сообщения. Буду рада увидеть ваш прогресс! 🎁❤️",
+  3: "С Новым годом! 🎄✨\nВы прошли целый месяц заботы о себе, и мой главный подарок — персональный разбор вашей осанки «ДО и ПОСЛЕ».\nЯ сравню ваши фото, покажу, что уже изменилось за 31 день, подскажу, на что обратить внимание дальше, и дам личные рекомендации для закрепления результата.\nСделайте фото «ПОСЛЕ» в тех же ракурсах и присылайте мне в личные сообщения. Буду рада увидеть ваш прогресс! 🎁❤️",
+};
+
 
   function checkGiftsAvailability() {
     const updatedOpenedDays = JSON.parse(localStorage.getItem("adventOpenedDays_2027")) || [];
