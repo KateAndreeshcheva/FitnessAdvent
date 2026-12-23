@@ -155,8 +155,8 @@ document.addEventListener("DOMContentLoaded", () => {
     13: "https://youtu.be/n3UC2gDohDw", 14: "https://youtu.be/8UDED-jqwrk", 15: "https://youtu.be/pVm8ZQAj37M", 16: "https://youtu.be/bd2ku-ZyoyQ",
     17: "https://youtu.be/rqfDq3hlU2Y", 18: "https://youtu.be/4T_-Sbxma2E", 19: "https://youtu.be/oBx818Ko1bc", 20: "https://youtu.be/begTaZaYRug",
     21: "https://youtu.be/r6nGNXR8zGk", 22: "https://youtu.be/7sUfI9UO9Wk", 23: "https://youtu.be/0rwH0mFAdEQ", 24: "https://youtu.be/tFi0yCh5QQc",
-    25: "https://youtu.be/Ly9y2aG7lmY", 26: "https://youtu.be", 27: "https://youtu.be", 28: "https://youtu.be",
-    29: "https://youtu.be", 30: "https://youtu.be", 31: "https://youtu.be",
+    25: "https://youtu.be/Ly9y2aG7lmY", 26: "https://youtu.be/26uBLHuYpYQ", 27: "https://youtu.be/2-7fP-UtNqw", 28: "https://youtu.be/H-0xzJTr0KM",
+    29: "https://youtu.be/3uO6s5IOOOM", 30: "https://youtu.be", 31: "https://youtu.be",
   };
 
   const toyColors = ["#e74c3c", "#3498db", "#9b59b6", "#e67e22", "#1abc9c", "#e84393", "#fdcb6e"];
